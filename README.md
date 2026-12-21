@@ -304,7 +304,19 @@ outputs/                                   All generated results, logs, and plot
   the evaluated LSTM was trained with (see §6) — mixing encoders across seeds silently
   inflates test RMSE by 10–100x without raising an error, so always double-check
   `--cvae-ckpt`/`--cvae-scaler` (or let `run_seeds.py` resolve them automatically).
+  
+## Citation
 
+If you use this code or build upon this work, please cite our paper:
+
+```bibtex
+@article{guietdupre2026latent,
+  title   = {Variational autoencoder latent compression for disturbance-robust Raman soft sensing of penicillin fermentation},
+  author  = {Guiet-Dupr{\'e}, Gabriel and Hassane, Malik and Medeiros Machado, Guilherme},
+  journal = {Preprint submitted to Elsevier},
+  year    = {2026},
+  url     = {https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor}
+}
 ---
 
 *Internal project — ReaKt / Genopole. Not for redistribution.*
