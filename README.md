@@ -318,5 +318,3 @@ If you use this code or build upon this work, please cite our paper:
   url     = {https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor}
 }
 ---
-
-*Internal project — ReaKt / Genopole. Not for redistribution.*
