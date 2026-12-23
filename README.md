@@ -317,4 +317,3 @@ If you use this code or build upon this work, please cite our paper:
   year    = {2026},
   url     = {https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor}
 }
----
