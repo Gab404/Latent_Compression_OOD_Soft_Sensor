@@ -309,13 +309,13 @@ outputs/                                   All generated results, logs, and plot
 
 If you use this code or build upon this work, please cite our paper:
 
-bibtex
+```bibtex
 @article{guietdupre2026latent,
   title   = {Variational autoencoder latent compression for disturbance-robust Raman soft sensing of penicillin fermentation},
-  author  = {Guiet-Dupr{\'e}, Gabriel and Hassane, Malik and Medeiros Machado, Guilherme and Picot, Julien},
+  author  = {Guiet-Dupr{\'e}, Gabriel and Hassane, Malik and Medeiros Machado, Guilherme},
   journal = {Preprint submitted to Elsevier},
   year    = {2026},
-  url     = {https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor}
+  url     = {[https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor](https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor)}
 }
 
 ## References
