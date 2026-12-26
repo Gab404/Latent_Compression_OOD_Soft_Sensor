@@ -309,7 +309,7 @@ outputs/                                   All generated results, logs, and plot
 
 If you use this code or build upon this work, please cite our paper:
 
-```bibtex
+bibtex
 @article{guietdupre2026latent,
   title   = {Variational autoencoder latent compression for disturbance-robust Raman soft sensing of penicillin fermentation},
   author  = {Guiet-Dupr{\'e}, Gabriel and Hassane, Malik and Medeiros Machado, Guilherme and Picot, Julien},
@@ -317,3 +317,39 @@ If you use this code or build upon this work, please cite our paper:
   year    = {2026},
   url     = {https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor}
 }
+
+## References
+
+<details>
+<summary>Show all 39 references cited in the paper</summary>
+
+1. Acosta-Pavas, J. C., Robles-Rodriguez, C. E., Griol, D., Daboussi, F., Aceves-Lara, C. A., Corrales, D. C., 2024. Soft sensors based on interpretable learners for industrial-scale fed-batch fermentation: Learning from simulations. *Comput. Chem. Eng.* 187, 108736. https://doi.org/10.1016/j.compchemeng.2024.108736
+2. Augustin, M. A., Hartley, C. J., Maloney, G., Tyndall, S., 2024. Innovation in precision fermentation for food ingredients. *Crit. Rev. Food Sci. Nutr.* 64, 6218–6238. https://doi.org/10.1080/10408398.2023.2166014
+3. Bangi, M. S. F., Kao, K., Kwon, J. S.-I., 2022. Physics-informed neural networks for hybrid modeling of lab-scale batch fermentation for β-carotene production using *Saccharomyces cerevisiae*. *Chem. Eng. Res. Des.* 179, 415–423. https://doi.org/10.1016/j.cherd.2022.01.041
+4. Berry, B., Moretto, J., Matthews, T., Smelko, J., Wiltberger, K., 2015. Cross-scale predictive modeling of CHO cell culture growth and metabolites using Raman spectroscopy and multivariate analysis. *Biotechnol. Prog.* 31, 566–577. https://doi.org/10.1002/btpr.2035
+5. Brandt, J., Mattsson, K., Hassellöv, M., 2021. Deep learning for reconstructing low-quality FTIR and Raman spectra: A case study in microplastic analyses. *Anal. Chem.* 93, 16360–16368. https://doi.org/10.1021/acs.analchem.1c02618
+6. Buckley, K., Ryder, A. G., 2017. Applications of Raman spectroscopy in biopharmaceutical manufacturing: A short review. *Appl. Spectrosc.* 71, 1085–1116. https://doi.org/10.1177/0003702817703270
+7. Burgess, C. P., Higgins, I., Pal, A., Matthey, L., Watters, N., Desjardins, G., Lerchner, A., 2018. Understanding disentangling in β-VAE. *arXiv preprint arXiv:1804.03599*. https://doi.org/10.48550/arXiv.1804.03599
+8. Dowson, D. C., Landau, B. V., 1982. The Fréchet distance between multivariate normal distributions. *J. Multivariate Anal.* 12, 450–455. https://doi.org/10.1016/0047-259X(82)90077-X
+9. Esmonde-White, K. A., Cuellar, M., Lewis, I. R., 2022. The role of Raman spectroscopy in biopharmaceuticals from development to manufacturing. *Anal. Bioanal. Chem.* 414, 969–991. https://doi.org/10.1007/s00216-021-03727-4
+10. Fujiwara, K., Kano, M., Hasebe, S., Takinami, A., 2009. Soft-sensor development using correlation-based just-in-time modeling. *AIChE J.* 55, 1754–1765. https://doi.org/10.1002/aic.11791
+11. Goldrick, S., Ştefan, A., Lovett, D., Montague, G., Lennox, B., 2015. The development of an industrial-scale fed-batch fermentation simulation. *J. Biotechnol.* 193, 70–82. https://doi.org/10.1016/j.jbiotec.2014.10.029
+12. Goldrick, S., Duran-Villalobos, C. A., Jankauskas, K., Lovett, D., Farid, S. S., Lennox, B., 2019. Modern day monitoring and control challenges outlined on an industrial-scale benchmark fermentation process. *Comput. Chem. Eng.* 130, 106471. https://doi.org/10.1016/j.compchemeng.2019.05.037
+13. Gretton, A., Borgwardt, K. M., Rasch, M. J., Schölkopf, B., Smola, A., 2012. A kernel two-sample test. *J. Mach. Learn. Res.* 13, 723–773. https://jmlr.org/papers/v13/gretton12a.html
+14. Han, M., Dang, Y., Han, J., 2024. Denoising and baseline correction methods for Raman spectroscopy based on convolutional autoencoder: A unified solution. *Sensors* 24, 3161. https://doi.org/10.3390/s24103161
+15. Hara, R., Kobayashi, W., Yamanaka, H., Murayama, K., Shimoda, S., Ozaki, Y., 2023. Development of Raman calibration model without culture data for in-line analysis of metabolites in cell culture media. *Appl. Spectrosc.* 77, 521–533. https://doi.org/10.1177/00037028231160197
+16. Higgins, I., Matthey, L., Pal, A., Burgess, C., Glorot, X., Botvinick, M., Mohamed, S., Lerchner, A., 2017. β-VAE: Learning basic visual concepts with a constrained variational framework, in: *Proceedings of the 5th International Conference on Learning Representations (ICLR)*.
+17. Hochreiter, S., Schmidhuber, J., 1997. Long short-term memory. *Neural Comput.* 9, 1735–1780. https://doi.org/10.1162/neco.1997.9.8.1735
+18. Kingma, D. P., Ba, J., 2015. Adam: A method for stochastic optimization, in: *Proceedings of the 3rd International Conference on Learning Representations (ICLR)*. *arXiv preprint arXiv:1412.6980*. https://doi.org/10.48550/arXiv.1412.6980
+19. Kingma, D. P., Welling, M., 2014. Auto-encoding variational Bayes, in: *Proceedings of the 2nd International Conference on Learning Representations (ICLR)*. *arXiv preprint arXiv:1312.6114*. https://doi.org/10.48550/arXiv.1312.6114
+20. Kjeldahl, K., Bro, R., 2010. Some common misunderstandings in chemometrics. *J. Chemom.* 24, 558–564. https://doi.org/10.1002/cem.1346
+21. Kumar, A., Sattigeri, P., Balakrishnan, A., 2018. Variational inference of disentangled latent concepts from unlabeled observations, in: *Proceedings of the 6th International Conference on Learning Representations (ICLR)*.
+22. Lee, H. J., Lee, S., Lee, J. M., 2022. Online synchronization in latent variable model predictive control for trajectory tracking of an uneven batch process. *Ind. Eng. Chem. Res.* 61, 594–604. https://doi.org/10.1021/acs.iecr.1c03898
+23. Locatello, F., Bauer, S., Lucic, M., Rätsch, G., Gelly, S., Schölkopf, B., Bachem, O., 2019. Challenging common assumptions in the unsupervised learning of disentangled representations, in: *Proceedings of the 36th International Conference on Machine Learning (ICML)*, PMLR 97, pp. 4114–4124.
+24. Luo, R., Popp, J., Bocklitz, T., 2022. Deep learning for Raman spectroscopy: A review. *Analytica* 3, 287–301. https://doi.org/10.3390/analytica3030020
+25. Lussier, F., Thibault, V., Charron, B., Wallace, G. Q., Masson, J.-F., 2020. Deep learning and artificial intelligence methods for Raman and surface-enhanced Raman scattering. *TrAC Trends Anal. Chem.* 124, 115796. https://doi.org/10.1016/j.trac.2019.115796
+26. Magri, L., Doan, N. A. K., 2022. On interpretability and proper latent decomposition of autoencoders. *Center for Turbulence Research, Annual Research Briefs*. *arXiv preprint arXiv:2211.08345*. https://doi.org/10.48550/arXiv.2211.08345
+27. Metcalfe, B., Acosta-Pavas, J. C., Robles-Rodriguez, C. E., Georgakilas, G. K., Dalamagas, T., Aceves-Lara, C. A., Daboussi, F., Koehorst, J. J., Corrales, D. C., 2025. Towards a machine learning operations (MLOps) soft sensor for real-time predictions in industrial-scale fed-batch fermentation. *Comput. Chem. Eng.* 194, 108991. https://doi.org/10.1016/j.compchemeng.2024.108991
+28. Savitzky, A., Golay, M. J. E., 1964. Smoothing and differentiation of data by simplified least squares procedures. *Anal. Chem.* 36, 1627–1639. https://doi.org/10.1021/ac60214a047
+29. Shah, P., Sheriff, M. Z., Bangi, M. S. F., Kravaris, C., Kwon
+
