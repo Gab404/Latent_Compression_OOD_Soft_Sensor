@@ -315,10 +315,11 @@ If you use this code or build upon this work, please cite our paper:
   author  = {Guiet-Dupr{\'e}, Gabriel and Hassane, Malik and Medeiros Machado, Guilherme},
   journal = {Preprint submitted to Elsevier},
   year    = {2026},
-  url     = {[https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor](https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor)}
+  url     = {https://github.com/Gab404/Latent_Compression_OOD_Soft_Sensor}
 }
 
-```` ``` ````
+```
+
 ## References
 
 <details>
